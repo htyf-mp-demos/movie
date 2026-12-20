@@ -116,7 +116,7 @@
       "@parcel/watcher@2.6.0",
       "esbuild@0.25.5",
       "react-native-nitro-http-server@1.11.0",
-      "re2@1.27.0"
+      "re2@1.27.2"
     ]
   }
 }
