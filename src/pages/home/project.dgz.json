@@ -1,0 +1,8 @@
+{
+  "type": "app",
+  "name": "88影视",
+  "projectname": "88影视",
+  "appid": "88_movie",
+  "appUrlConfig": "https://raw.githubusercontent.com/htyf-mp-demos/demo/main/88_movie/app.json",
+  "zipUrl": "https://raw.githubusercontent.com/htyf-mp-demos/demo/main/88_movie/dist.dgz"
+}
